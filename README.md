@@ -182,18 +182,16 @@ The following accounts can be used to test the application.
 ### Student Account
 
 ```text
-Email: student@example.com
+Email: student@test.com
 Password: password
 Role: Student
-```
 
 ### Faculty Account
 
 ```text
-Email: faculty@example.com
+Email: faculty@test.com
 Password: password
 Role: Faculty
-```
 
 > These test accounts are created by the database seeder.
 
@@ -273,19 +271,22 @@ This prevents users from accessing functionality outside their assigned role.
 
 ### Student Dashboard
 
-Add student dashboard screenshot here.
+![Student Dashboard](screenshots/student-dashboard1.png)
+![Student Dashboard](screenshots/student-dashboard2.png)
 
 ### Submit Achievement
 
-Add achievement submission screenshot here.
+![Submit Achievement](screenshots/submit-achievement.png)
 
 ### Faculty Dashboard
 
-Add faculty dashboard screenshot here.
+![Faculty Dashboard](screenshots/faculty-dashboard.png)
 
 ### Achievement Review
 
-Add achievement review screenshot here.
+![Achievement Review](screenshots/achievement-review.png)
+
+---
 
 ---
 
